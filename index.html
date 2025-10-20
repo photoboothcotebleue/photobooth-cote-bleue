@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Photobooth CÔTE BLEUE</title>
+  <link rel="stylesheet" href="style.css">
+  <meta name="description" content="Photobooth CÔTE BLEUE - Immortalisez vos plus beaux moments avec élégance.">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="images/logo.png" alt="Logo Photobooth Cote Bleue" class="logo">
+        <div class="brand-text">
+          <h1>Photobooth <span class="accent">CÔTE BLEUE</span></h1>
+          <p class="slogan">Immortalisez vos plus beaux moments avec élégance.</p>
+        </div>
+      </div>
+      <nav class="nav">
+        <a href="#services">Services</a>
+        <a href="#gallery">Galerie</a>
+        <a href="#pricing">Tarifs</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <h2>Animation photobooth pour mariages, événements & entreprises</h2>
+          <p>Location complète avec impression instantanée, personnalisations et option attendant sur place.</p>
+          <div class="cta-row">
+            <a class="btn primary" href="#contact">Réserver</a>
+            <a class="btn ghost" href="#gallery">Voir la galerie</a>
+          </div>
+        </div>
+        <div class="hero-image" aria-hidden="true">
+          <!-- decorative area for future image -->
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <div class="container">
+        <h3>Nos services</h3>
+        <div class="cards">
+          <div class="card">
+            <h4>Location complète</h4>
+            <p>Photobooth prêt à l'emploi, installation et désinstallation incluses.</p>
+          </div>
+          <div class="card">
+            <h4>Impression instantanée</h4>
+            <p>Options d'impression 2x6, 4x6, templates personnalisés.</p>
+          </div>
+          <div class="card">
+            <h4>Personnalisation</h4>
+            <p>Templates, logos et filtres aux couleurs de votre événement.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="section dark-section">
+      <div class="container">
+        <h3>Galerie</h3>
+        <p class="muted">Remplacez ces images par vos propres photos dans le dossier <code>/images/</code>.</p>
+        <div class="gallery-grid">
+          <div class="gallery-item">Image 1</div>
+          <div class="gallery-item">Image 2</div>
+          <div class="gallery-item">Image 3</div>
+          <div class="gallery-item">Image 4</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="section">
+      <div class="container">
+        <h3>Tarifs & options</h3>
+        <table class="pricing-table" aria-describedby="pricing-info">
+          <caption id="pricing-info" class="muted">Exemples de formules — adaptez selon vos besoins.</caption>
+          <thead>
+            <tr><th>Formule</th><th>Durée</th><th>Prix</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Essentiel</td><td>2 heures</td><td>€150</td></tr>
+            <tr><td>Standard</td><td>4 heures</td><td>€250</td></tr>
+            <tr><td>Premium</td><td>6 heures</td><td>€380</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="contact" class="section dark-section">
+      <div class="container contact-grid">
+        <div>
+          <h3>Contact rapide</h3>
+          <p>Pour toute demande ou réservation :</p>
+          <ul class="contact-list">
+            <li>Email : <a href="mailto:cb.photobooth13@gmail.com">cb.photobooth13@gmail.com</a></li>
+            <li>Téléphone : <a href="tel:+33779432524">07 79 43 25 24</a></li>
+          </ul>
+          <p class="muted">Ou utilisez le formulaire ci-contre — les messages sont envoyés directement à notre adresse.</p>
+        </div>
+
+        <div>
+          <h3>Formulaire de contact</h3>
+          <!-- Using FormSubmit.co to send directly to the provided email -->
+          <form action="https://formsubmit.co/cb.photobooth13@gmail.com" method="POST" class="contact-form">
+            <!-- disable captcha to simplify, _next to redirect to thank-you section -->
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_next" value="https://example.com/thank-you.html">
+            <label for="name">Nom</label>
+            <input id="name" name="name" type="text" required>
+            <label for="email">E-mail</label>
+            <input id="email" name="email" type="email" required>
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+            <div class="form-row">
+              <button type="submit" class="btn primary">Envoyer</button>
+              <button type="reset" class="btn ghost">Réinitialiser</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div>© 2025 Photobooth CÔTE BLEUE</div>
+        <div>cb.photobooth13@gmail.com • 07 79 43 25 24</div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
